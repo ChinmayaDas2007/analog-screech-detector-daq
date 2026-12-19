@@ -1,0 +1,174 @@
+** Drc report for acoustic_resonance_detector.kicad_pcb **
+** Created on 2026-12-03T01:04:49 **
+** Report includes: Errors, Warnings **
+
+** Found 40 DRC violations **
+[items_not_allowed]: Items not allowed (keepout area of J3)
+    Rule: keepout area of J3; error
+    @(150.3750 mm, 129.9100 mm): Pad 5 [/Digital Core ESP32/CLK] of J3 on F.Cu
+[items_not_allowed]: Items not allowed (keepout area of J3)
+    Rule: keepout area of J3; error
+    @(149.2750 mm, 129.9100 mm): Pad 6 [GND] of J3 on F.Cu
+[items_not_allowed]: Items not allowed (keepout area of J3)
+    Rule: keepout area of J3; error
+    @(152.0000 mm, 137.6350 mm): Footprint J3
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.5000 mm; actual 0.4421 mm)
+    Rule: board setup constraints hole; error
+    @(188.9550 mm, 134.3300 mm): Pad B4 [+5V] of J5 on F.Cu
+    @(190.4000 mm, 133.8900 mm): NPTH pad of J5
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.5000 mm; actual 0.4421 mm)
+    Rule: board setup constraints hole; error
+    @(188.9550 mm, 134.3300 mm): Pad A9 [+5V] of J5 on F.Cu
+    @(190.4000 mm, 133.8900 mm): NPTH pad of J5
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.5000 mm; actual 0.4200 mm)
+    Rule: board setup constraints hole; error
+    @(188.9550 mm, 133.5300 mm): Pad B1 [GND] of J5 on F.Cu
+    @(190.4000 mm, 133.8900 mm): NPTH pad of J5
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.5000 mm; actual 0.4200 mm)
+    Rule: board setup constraints hole; error
+    @(188.9550 mm, 133.5300 mm): Pad A12 [GND] of J5 on F.Cu
+    @(190.4000 mm, 133.8900 mm): NPTH pad of J5
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.5000 mm; actual 0.4200 mm)
+    Rule: board setup constraints hole; error
+    @(188.9550 mm, 140.0300 mm): Pad B12 [GND] of J5 on F.Cu
+    @(190.4000 mm, 139.6700 mm): NPTH pad of J5
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.5000 mm; actual 0.4421 mm)
+    Rule: board setup constraints hole; error
+    @(188.9550 mm, 139.2300 mm): Pad A4 [+5V] of J5 on F.Cu
+    @(190.4000 mm, 139.6700 mm): NPTH pad of J5
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.5000 mm; actual 0.4200 mm)
+    Rule: board setup constraints hole; error
+    @(188.9550 mm, 140.0300 mm): Pad A1 [GND] of J5 on F.Cu
+    @(190.4000 mm, 139.6700 mm): NPTH pad of J5
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.5000 mm; actual 0.4421 mm)
+    Rule: board setup constraints hole; error
+    @(188.9550 mm, 139.2300 mm): Pad B9 [+5V] of J5 on F.Cu
+    @(190.4000 mm, 139.6700 mm): NPTH pad of J5
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(160.9600 mm, 109.8500 mm): PTH pad 39 [GND] of U11
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(159.5600 mm, 109.8500 mm): PTH pad 39 [GND] of U11
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(161.6600 mm, 110.5500 mm): PTH pad 39 [GND] of U11
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(160.2600 mm, 110.5500 mm): PTH pad 39 [GND] of U11
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(158.8600 mm, 110.5500 mm): PTH pad 39 [GND] of U11
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(160.9600 mm, 111.2500 mm): PTH pad 39 [GND] of U11
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(159.5600 mm, 111.2500 mm): PTH pad 39 [GND] of U11
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(161.6600 mm, 111.9500 mm): PTH pad 39 [GND] of U11
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(160.2600 mm, 111.9500 mm): PTH pad 39 [GND] of U11
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(158.8600 mm, 111.9500 mm): PTH pad 39 [GND] of U11
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(160.9600 mm, 112.6500 mm): PTH pad 39 [GND] of U11
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(159.5600 mm, 112.6500 mm): PTH pad 39 [GND] of U11
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(106.5000 mm, 76.0000 mm): Via [-12V] on F.Cu - B.Cu
+[holes_co_located]: Drilled holes co-located
+    Local override; warning
+    @(114.0000 mm, 76.0000 mm): Via [-12V] on F.Cu - B.Cu
+    @(114.0000 mm, 76.0000 mm): Via [-12V] on F.Cu - B.Cu
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(108.5100 mm, 105.3100 mm): Segment of RV1 on F.Silkscreen
+    @(108.8500 mm, 105.0000 mm): Reference field of R8
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(108.5100 mm, 101.5900 mm): Segment of RV1 on F.Silkscreen
+    @(108.8500 mm, 105.0000 mm): Reference field of R8
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(108.5100 mm, 93.1400 mm): Segment of RV2 on F.Silkscreen
+    @(108.8500 mm, 95.4125 mm): Reference field of R9
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(121.2950 mm, 91.8575 mm): Reference field of C18
+    @(121.3450 mm, 90.7175 mm): Reference field of C15
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(131.4425 mm, 120.0450 mm): Reference field of R25
+    @(131.1450 mm, 119.4500 mm): Reference field of U9
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(131.6696 mm, 119.1300 mm): Segment of R25 on F.Silkscreen
+    @(131.1450 mm, 119.4500 mm): Reference field of U9
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(121.8150 mm, 138.8275 mm): Reference field of D8
+    @(119.7600 mm, 138.6800 mm): Segment of J7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(131.1450 mm, 120.4500 mm): Arc of U9 on F.Silkscreen
+    @(131.4425 mm, 120.0450 mm): Reference field of R25
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(133.5950 mm, 120.4500 mm): Segment of U9 on F.Silkscreen
+    @(131.4425 mm, 120.0450 mm): Reference field of R25
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(131.4425 mm, 120.0450 mm): Reference field of R25
+    @(130.1450 mm, 120.4500 mm): Segment of U9 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(134.6200 mm, 93.9000 mm): Reference field of U8
+    @(136.3650 mm, 93.1050 mm): Reference field of C25
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(125.9075 mm, 87.4275 mm): Reference field of R16
+    @(125.8700 mm, 86.2825 mm): Reference field of C22
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(183.4500 mm, 57.5750 mm): Reference field of C5
+    @(176.8650 mm, 57.0150 mm): Segment of C3 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(131.1450 mm, 119.4500 mm): Reference field of U9
+    @(130.5300 mm, 118.3950 mm): Pad 2 [/Analog Front End/FAULT_KILL] of R25 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(131.1450 mm, 119.4500 mm): Reference field of U9
+    @(132.3550 mm, 118.3950 mm): Pad 1 [Net-(R25-Pad1)] of R25 on F.Cu
+
+** Found 3 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(151.4750 mm, 129.9100 mm): Pad 4 [+3.3V] of J3 on F.Cu
+    @(151.2050 mm, 124.6000 mm): Track [+3.3V] on F.Cu, length 1.3050 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.5000 mm, 109.5000 mm): Track [+12V] on B.Cu, length 5.6569 mm
+    @(114.2450 mm, 107.3375 mm): Pad 1 [+12V] of R14 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.9550 mm, 137.5300 mm): Track [Net-(U10-UD-)] on F.Cu, length 2.3024 mm
+    @(188.9550 mm, 136.5300 mm): Pad A7 [Net-(U10-UD-)] of J5 on F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

@@ -1,0 +1,603 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a38e80b9-ed14-4375-8531-ddec5e30577b")
+	(paper "A4")
+	(title_block
+		(title "System Block Diagram")
+		(date "28 Nov 2026")
+		(rev "0")
+	)
+	(lib_symbols)
+	(junction
+		(at 66.04 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "799fb868-981c-4236-b939-1ef3d66a9df6")
+	)
+	(wire
+		(pts
+			(xy 204.47 130.81) (xy 190.5 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04093028-02c1-4705-b4c6-49456ef2985a")
+	)
+	(wire
+		(pts
+			(xy 180.34 68.58) (xy 187.96 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e399bc1-1e0d-4927-be92-d75a6ca43fc0")
+	)
+	(wire
+		(pts
+			(xy 187.96 68.58) (xy 187.96 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10d3f3c5-6747-40a5-8b7d-0d5af6d3d05c")
+	)
+	(wire
+		(pts
+			(xy 194.31 63.5) (xy 194.31 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a6fface-c605-453a-823b-45c1ac61172e")
+	)
+	(wire
+		(pts
+			(xy 120.65 68.58) (xy 132.08 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "202e5371-df49-4d39-ba3f-443e5d9950b3")
+	)
+	(wire
+		(pts
+			(xy 185.42 90.17) (xy 185.42 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2050620f-5e87-4907-b9d1-04e88f651410")
+	)
+	(wire
+		(pts
+			(xy 62.23 97.79) (xy 66.04 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ba0f11d-fe6d-4f0b-9c3f-2122a41c8ed8")
+	)
+	(wire
+		(pts
+			(xy 62.23 95.25) (xy 105.41 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "414a9551-7ba4-48df-8317-5b1db77938ce")
+	)
+	(wire
+		(pts
+			(xy 105.41 66.04) (xy 132.08 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42812142-0e08-48a5-a512-a64b0aea3891")
+	)
+	(wire
+		(pts
+			(xy 187.96 133.35) (xy 204.47 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fc463e2-d9d6-41ce-a1f0-e3540febd8a3")
+	)
+	(wire
+		(pts
+			(xy 120.65 97.79) (xy 120.65 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57d963eb-a3ab-4936-88fd-5b84e861f77e")
+	)
+	(wire
+		(pts
+			(xy 185.42 135.89) (xy 204.47 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b2a94cc-780b-415c-ab65-bb4a6eed9d58")
+	)
+	(wire
+		(pts
+			(xy 190.5 66.04) (xy 180.34 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69b6d2ce-ad50-424f-af75-bf9480fd1582")
+	)
+	(wire
+		(pts
+			(xy 66.04 140.97) (xy 204.47 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "754a366a-72c7-4e83-871a-9b1f6eeecc59")
+	)
+	(wire
+		(pts
+			(xy 95.25 87.63) (xy 95.25 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "781956ac-70d8-4aa6-9d85-eca12db58f0c")
+	)
+	(wire
+		(pts
+			(xy 83.82 92.71) (xy 62.23 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82a579bc-323a-475a-8a9b-1b58c5f3998c")
+	)
+	(wire
+		(pts
+			(xy 204.47 138.43) (xy 83.82 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8455008d-bdd8-4b28-89f7-f4fe9188823d")
+	)
+	(wire
+		(pts
+			(xy 105.41 95.25) (xy 105.41 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a8ad9ec-be35-4dfc-bedd-aad686797077")
+	)
+	(wire
+		(pts
+			(xy 95.25 63.5) (xy 132.08 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9181ca9d-3845-4875-84f4-89462f6c0ca7")
+	)
+	(wire
+		(pts
+			(xy 62.23 90.17) (xy 185.42 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9576c457-39bf-42f8-9777-7b9c57a07c82")
+	)
+	(wire
+		(pts
+			(xy 190.5 130.81) (xy 190.5 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a060d657-f351-43cb-a9c0-30e5c7558493")
+	)
+	(wire
+		(pts
+			(xy 83.82 138.43) (xy 83.82 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bda30dd3-a565-4abc-8df4-d71c07933832")
+	)
+	(wire
+		(pts
+			(xy 66.04 97.79) (xy 66.04 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7e8203e-f549-4454-8590-18a02c77ddcb")
+	)
+	(wire
+		(pts
+			(xy 66.04 97.79) (xy 120.65 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8ebbc2a-ab59-42df-979d-54e4ec93364f")
+	)
+	(wire
+		(pts
+			(xy 194.31 128.27) (xy 204.47 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e99bd197-bb20-404b-8685-289e2644af3f")
+	)
+	(wire
+		(pts
+			(xy 180.34 63.5) (xy 194.31 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef188519-9370-4b3d-bb1e-271546918d2d")
+	)
+	(wire
+		(pts
+			(xy 62.23 87.63) (xy 95.25 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9ae0dda-cd13-484f-85bf-7abdf511b166")
+	)
+	(sheet
+		(at 204.47 125.73)
+		(size 60.96 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "466c79f9-c300-4918-9ce3-f4cdd4c1caf0")
+		(property "Sheetname" "Digital Core ESP32"
+			(at 204.47 125.0184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "esp32.kicad_sch"
+			(at 204.47 147.9046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FAULT_KILL" input
+			(at 204.47 128.27 180)
+			(uuid "4b1f71f8-b4aa-4b41-9e69-bf780c320f9e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "env" input
+			(at 204.47 130.81 180)
+			(uuid "25175dff-e10b-42f8-bd50-eaf590c59f8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "sig_ADC_conf" input
+			(at 204.47 133.35 180)
+			(uuid "d9c8e199-b8fd-406a-9025-edf07a98311a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+3.3V" input
+			(at 204.47 135.89 180)
+			(uuid "6f2e2a76-4fdd-44df-8f6d-e8e6563c81ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+5V" input
+			(at 204.47 138.43 180)
+			(uuid "90649398-9db9-4d8b-9aea-ba854b73d442")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 204.47 140.97 180)
+			(uuid "6f26a03a-7069-4098-8b8f-9b0475cd9cad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "acoustic_resonance_detector"
+				(path "/a38e80b9-ed14-4375-8531-ddec5e30577b"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 85.09)
+		(size 34.29 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "81bfe297-577a-4a96-92d6-e07ce2d9c6d0")
+		(property "Sheetname" "Power Supply"
+			(at 27.94 84.3784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 27.94 107.2646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+12V" output
+			(at 62.23 87.63 0)
+			(uuid "a0e0a61c-17d2-4436-809b-b0896f0618f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+3.3V" output
+			(at 62.23 90.17 0)
+			(uuid "bbdbcf1d-a4b0-44a9-9b6c-c0cb02ac2524")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+5V" output
+			(at 62.23 92.71 0)
+			(uuid "196d4a1b-5bc9-49d8-8c95-08a7d4c91484")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "-12V" output
+			(at 62.23 95.25 0)
+			(uuid "f618ae2f-54e2-484b-ac0d-4ea0992be770")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" output
+			(at 62.23 97.79 0)
+			(uuid "c1e4768e-cc4c-4317-a2b5-e8e7a7d4ba37")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "acoustic_resonance_detector"
+				(path "/a38e80b9-ed14-4375-8531-ddec5e30577b"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 132.08 60.96)
+		(size 48.26 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b57feeca-15f5-4b78-9448-e9947213ff94")
+		(property "Sheetname" "Analog Front End"
+			(at 132.08 60.2484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "analog.kicad_sch"
+			(at 132.08 83.1346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+12V" input
+			(at 132.08 63.5 180)
+			(uuid "92c1ea55-40b8-4078-8a82-27d760042abf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "-12V" input
+			(at 132.08 66.04 180)
+			(uuid "999d6089-3a10-46cf-b3b8-b5f2f93569a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 132.08 68.58 180)
+			(uuid "996fb644-8dbd-452d-a6ae-f822089c1a46")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAULT_KILL" output
+			(at 180.34 63.5 0)
+			(uuid "b56cc4d0-5053-454a-ad8f-426947dbbe4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "env" output
+			(at 180.34 66.04 0)
+			(uuid "02dace69-0006-43d8-85ac-cba1edb75f8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "sig_ADC_conf" output
+			(at 180.34 68.58 0)
+			(uuid "82e35d8e-b182-4c62-a5af-a3abf2a3b62e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "acoustic_resonance_detector"
+				(path "/a38e80b9-ed14-4375-8531-ddec5e30577b"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
