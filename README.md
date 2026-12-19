@@ -1,11 +1,13 @@
-# Project ASD — Analog Screech Detection & DAQ
+# Analog Screech Detector & DAQ
+
+![Top 3D PCB render of the 4-layer Analog Screech Detector & DAQ board](docs/images/pcb_top_3d.png)
 
 4-layer mixed-signal rocket engine combustion instability ("screech", 4–20 kHz) detector with a zero-latency analog hardware kill-switch and dual data acquisition (MicroSD + wired UART).
 
 ## Quick Links
 
 - **Design Documentation (CDR PDF):** [`docs/Analog_Screech_Detection_and_DAQ.pdf`](docs/Analog_Screech_Detection_and_DAQ.pdf)
-- **Interactive HTML BOM:** [`docs/ibom.html`](docs/ibom.html) *(GitHub Pages: `https://chinmayadas2007.github.io/Project-ASD/ibom.html`)*
+- **Interactive HTML BOM:** [`docs/ibom.html`](docs/ibom.html) *(GitHub Pages: `https://chinmayadas2007.github.io/analog-screech-detector-daq/ibom.html`)*
 - **KiCad Hardware Source:** [`hardware/`](hardware/)
 - **JLCPCB Manufacturing Outputs:** [`production/`](production/)
 - **Design Reports (DRC / Board Report):** [`docs/reports/`](docs/reports/)
@@ -24,7 +26,7 @@
 ## Repository Structure
 
 ```text
-Project-ASD/
+analog-screech-detector-daq/
 ├── hardware/
 │   ├── acoustic_resonance_detector.kicad_pro   # KiCad project configuration
 │   ├── acoustic_resonance_detector.kicad_pcb   # 4-layer PCB layout
@@ -43,6 +45,9 @@ Project-ASD/
 ├── docs/
 │   ├── Analog_Screech_Detection_and_DAQ.pdf    # Full engineering & CDR documentation
 │   ├── ibom.html                               # Interactive HTML BOM (GitHub Pages)
+│   ├── images/
+│   │   ├── pcb_top_3d.png                      # 3D top PCB render (README hero)
+│   │   └── social_preview_1280x640.png         # GitHub social preview (1280x640)
 │   └── reports/
 │       ├── DRC.rpt                             # KiCad Design Rule Check report
 │       └── report.txt                          # Board & fabrication report
